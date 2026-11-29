@@ -1,0 +1,1595 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <title>
+      SellerOps Partners | Noon, Amazon &amp; Trendyol Account Management UAE
+    </title>
+    <meta
+      name="description"
+      content="Listings, account management, ads and sales growth for Noon, Amazon and Trendyol sellers in the UAE."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      /* ============ CONSTANTS: change email / phone ONLY here. Used everywhere on the page ============ */
+      const EMAIL = "sumitshukla509@gmail.com";
+      const PHONE = "+971589720966";
+      const BRAND = "SellerOps Partners";
+      const SHOW_SAMPLE_TAG = true; /* small "Sample reviews" caption under the review cards. Set false to hide. */
+      /* ================================================================================================ */
+      const WA = PHONE.replace(/\D/g, "");
+      (function () {
+        var t = null;
+        try {
+          t = localStorage.getItem("theme");
+        } catch (e) {}
+        if (t !== "light" && t !== "dark")
+          t = matchMedia("(prefers-color-scheme: dark)").matches
+            ? "dark"
+            : "light";
+        document.documentElement.setAttribute("data-theme", t);
+      })();
+    </script>
+    <style>
+      :root {
+        --bg: #fff;
+        --bg2: #f5f5f5;
+        --card: #fff;
+        --ink: #2c2c2c;
+        --dim: #505050;
+        --line: #e1e1e1;
+        --a: #6a35c9;
+        --a2: #52289e;
+        --b: #1e7f3c;
+        --c: #8a8a8a;
+        --s: #d98a00;
+        --on: #fff;
+        --shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+        --head: "Source Sans 3", "Segoe UI", sans-serif;
+        --body: "Source Sans 3", "Segoe UI", sans-serif;
+        color-scheme: light;
+      }
+      :root[data-theme="dark"] {
+        --bg: #161616;
+        --bg2: #1e1e1e;
+        --card: #262626;
+        --ink: #f3f3f3;
+        --dim: #b5b5b5;
+        --line: #3a3a3a;
+        --a: #8656ef;
+        --a2: #a78bfa;
+        --b: #4cc26b;
+        --c: #8a8a8a;
+        --s: #f5b544;
+        --shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
+        color-scheme: dark;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      html {
+        scroll-behavior: smooth;
+        scroll-padding-top: 84px;
+      }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font: 16px/1.6 var(--body);
+      }
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+      h1,
+      h2,
+      h3 {
+        font-family: var(--head);
+        margin: 0;
+        line-height: 1.1;
+        letter-spacing: -0.02em;
+      }
+      h2 {
+        font-size: clamp(28px, 3.6vw, 42px);
+        margin-bottom: 12px;
+      }
+      p {
+        margin: 0 0 12px;
+      }
+      .wrap {
+        max-width: 1160px;
+        margin: 0 auto;
+        padding: 0 24px;
+      }
+      .sec {
+        padding: clamp(60px, 8vw, 96px) 0;
+      }
+      .alt {
+        background: var(--bg2);
+      }
+      .lead {
+        color: var(--dim);
+        max-width: 60ch;
+        margin-bottom: 30px;
+      }
+      :focus-visible {
+        outline: 2px solid var(--b);
+        outline-offset: 3px;
+      }
+      .btn {
+        display: inline-block;
+        padding: 12px 22px;
+        border-radius: 12px;
+        font-weight: 700;
+        font-size: 15px;
+        border: 1px solid transparent;
+        cursor: pointer;
+        font-family: var(--body);
+        transition: 0.15s;
+      }
+      .btn-p {
+        background: var(--a);
+        color: var(--on);
+      }
+      .btn-p:hover {
+        background: var(--a2);
+        transform: translateY(-1px);
+      }
+      .btn-o {
+        border-color: var(--line);
+        background: var(--card);
+        color: var(--ink);
+      }
+      .btn-o:hover {
+        border-color: var(--b);
+      }
+      /* top bar + header */
+      .top {
+        background: #0b1030;
+        color: #c9d0f5;
+        font-size: 13px;
+      }
+      .top .wrap {
+        display: flex;
+        gap: 6px 22px;
+        flex-wrap: wrap;
+        padding-top: 8px;
+        padding-bottom: 8px;
+      }
+      .top a:hover {
+        color: #2dd4b0;
+      }
+      .top .r {
+        margin-left: auto;
+        color: #2dd4b0;
+        font-weight: 700;
+      }
+      header {
+        position: sticky;
+        top: 0;
+        z-index: 50;
+        background: color-mix(in srgb, var(--bg) 88%, transparent);
+        backdrop-filter: blur(12px);
+        border-bottom: 1px solid var(--line);
+      }
+      .nav {
+        display: flex;
+        align-items: center;
+        gap: 26px;
+        padding-top: 14px;
+        padding-bottom: 14px;
+      }
+      .logo {
+        font: 800 20px var(--head);
+        letter-spacing: -0.03em;
+      }
+      .logo i {
+        font-style: normal;
+        background: linear-gradient(90deg, var(--a), var(--b));
+        -webkit-background-clip: text;
+        background-clip: text;
+        color: transparent;
+      }
+      nav {
+        display: flex;
+        align-items: center;
+        gap: 24px;
+        margin-left: auto;
+      }
+      nav a:not(.btn) {
+        font-weight: 500;
+        font-size: 15px;
+        color: var(--dim);
+      }
+      nav a:not(.btn):hover {
+        color: var(--ink);
+      }
+      .tbtn,
+      .mbtn {
+        background: var(--card);
+        border: 1px solid var(--line);
+        color: var(--ink);
+        border-radius: 999px;
+        padding: 8px 14px;
+        font: 600 13.5px var(--body);
+        cursor: pointer;
+      }
+      .mbtn {
+        display: none;
+        border-radius: 10px;
+      }
+      /* hero */
+      .hero {
+        background:
+          radial-gradient(
+            900px 420px at 85% 0%,
+            color-mix(in srgb, var(--a) 20%, transparent),
+            transparent
+          ),
+          radial-gradient(
+            700px 380px at 0% 100%,
+            color-mix(in srgb, var(--b) 16%, transparent),
+            transparent
+          );
+      }
+      .slide {
+        display: none;
+        grid-template-columns: 1fr 1.05fr;
+        gap: 48px;
+        align-items: center;
+        padding: 64px 0 28px;
+      }
+      .slide.on {
+        display: grid;
+      }
+      .slide h1 {
+        font-size: clamp(34px, 5vw, 60px);
+        margin-bottom: 18px;
+        max-width: 16ch;
+      }
+      .slide p {
+        color: var(--dim);
+        font-size: 18px;
+        max-width: 44ch;
+        margin-bottom: 26px;
+      }
+      .ctrl {
+        display: flex;
+        gap: 10px;
+        align-items: center;
+        padding-bottom: 36px;
+      }
+      .ctrl button {
+        border: 1px solid var(--line);
+        background: var(--card);
+        color: var(--ink);
+        width: 38px;
+        height: 38px;
+        border-radius: 50%;
+        cursor: pointer;
+      }
+      .dot {
+        width: 26px !important;
+        height: 6px !important;
+        border-radius: 6px !important;
+        padding: 0;
+      }
+      .dot.on {
+        background: var(--b) !important;
+        border-color: var(--b) !important;
+      }
+      /* dashboard visual */
+      .dash {
+        background: var(--card);
+        border: 1px solid var(--line);
+        border-radius: 20px;
+        padding: 20px;
+        box-shadow: var(--shadow);
+      }
+      .dh {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 14px;
+        font: 700 16px var(--head);
+      }
+      .live {
+        font: 500 12px var(--body);
+        color: var(--b);
+      }
+      .kp {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 10px;
+        margin-bottom: 16px;
+      }
+      .kp div {
+        background: var(--bg2);
+        border-radius: 12px;
+        padding: 12px;
+      }
+      .kp small {
+        display: block;
+        color: var(--dim);
+        font-size: 12px;
+      }
+      .kp strong {
+        display: block;
+        font: 700 24px var(--head);
+      }
+      .kp em {
+        font-style: normal;
+        font-size: 12px;
+        color: var(--b);
+        font-weight: 700;
+      }
+      .bars {
+        display: flex;
+        align-items: flex-end;
+        gap: 8px;
+        height: 130px;
+      }
+      .bars i {
+        flex: 1;
+        border-radius: 6px 6px 2px 2px;
+        background: linear-gradient(180deg, var(--b), var(--a));
+      }
+      /* stats */
+      .stats {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+        gap: 24px;
+      }
+      .stats b {
+        font: 800 clamp(34px, 4vw, 50px) var(--head);
+        color: var(--a);
+      }
+      .stats span.l {
+        display: block;
+        color: var(--dim);
+        font-size: 14px;
+      }
+      /* generic grids */
+      .two {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr));
+        gap: clamp(28px, 5vw, 60px);
+        align-items: center;
+      }
+      .ticks {
+        list-style: none;
+        padding: 0;
+        margin: 18px 0 0;
+      }
+      .ticks li {
+        padding: 10px 0 10px 28px;
+        border-top: 1px solid var(--line);
+        position: relative;
+        color: var(--dim);
+      }
+      .ticks li:before {
+        content: "";
+        position: absolute;
+        left: 0;
+        top: 17px;
+        width: 14px;
+        height: 14px;
+        border-radius: 50%;
+        background: linear-gradient(135deg, var(--a), var(--b));
+      }
+      .tabs {
+        display: flex;
+        gap: 8px;
+        flex-wrap: wrap;
+        margin-bottom: 26px;
+      }
+      .tab {
+        background: var(--card);
+        border: 1px solid var(--line);
+        color: var(--dim);
+        padding: 9px 18px;
+        border-radius: 999px;
+        cursor: pointer;
+        font: 600 14px var(--body);
+      }
+      .tab.on {
+        background: var(--a);
+        color: var(--on);
+        border-color: var(--a);
+      }
+      .cards,
+      .plans {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(min(100%, 250px), 1fr));
+        gap: 16px;
+      }
+      .card,
+      .plan,
+      .rv {
+        background: var(--card);
+        border: 1px solid var(--line);
+        border-radius: 18px;
+        padding: 24px;
+        box-shadow: var(--shadow);
+      }
+      .card h3,
+      .plan h3 {
+        font-size: 19px;
+        margin-bottom: 8px;
+      }
+      .card p {
+        color: var(--dim);
+        font-size: 14.5px;
+        margin: 0;
+      }
+      .card.tag {
+        border-top: 3px solid var(--b);
+      }
+      .hide {
+        display: none !important;
+      }
+      .plan {
+        display: flex;
+        flex-direction: column;
+        position: relative;
+      }
+      .plan.f {
+        border-color: var(--a);
+        background: linear-gradient(
+          180deg,
+          color-mix(in srgb, var(--a) 10%, var(--card)),
+          var(--card)
+        );
+      }
+      .badge {
+        position: absolute;
+        top: -11px;
+        left: 20px;
+        background: var(--b);
+        color: #04251d;
+        font: 700 12px var(--body);
+        padding: 3px 11px;
+        border-radius: 999px;
+      }
+      .price {
+        font: 800 30px var(--head);
+        color: var(--a);
+        margin: 4px 0 14px;
+      }
+      .price small {
+        font: 500 13px var(--body);
+        color: var(--dim);
+      }
+      .plan ul {
+        list-style: none;
+        padding: 0;
+        margin: 0 0 20px;
+        flex: 1;
+      }
+      .plan li {
+        padding: 7px 0 7px 22px;
+        border-top: 1px solid var(--line);
+        color: var(--dim);
+        font-size: 14px;
+        position: relative;
+      }
+      .plan li:before {
+        content: "\2713";
+        position: absolute;
+        left: 0;
+        color: var(--b);
+        font-weight: 700;
+      }
+      .steps {
+        list-style: none;
+        padding: 0;
+        margin: 30px 0 0;
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 20px;
+        counter-reset: s;
+      }
+      .steps li {
+        counter-increment: s;
+        background: var(--card);
+        border: 1px solid var(--line);
+        border-radius: 18px;
+        padding: 24px;
+      }
+      .steps li:before {
+        content: counter(s);
+        display: grid;
+        place-items: center;
+        width: 34px;
+        height: 34px;
+        border-radius: 50%;
+        background: var(--a);
+        color: var(--on);
+        font: 700 15px var(--head);
+        margin-bottom: 14px;
+      }
+      .steps h3 {
+        font-size: 18px;
+        margin-bottom: 6px;
+      }
+      .steps p {
+        color: var(--dim);
+        font-size: 14.5px;
+        margin: 0;
+      }
+      .chips {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+      }
+      .chips span {
+        padding: 10px 18px;
+        border: 1px solid var(--line);
+        border-radius: 999px;
+        background: var(--card);
+        font-weight: 500;
+      }
+      /* insights dashboard */
+      .ins {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
+        gap: 18px;
+      }
+      .donut {
+        width: 100%;
+        max-width: 200px;
+        display: block;
+        margin: 0 auto 16px;
+      }
+      .leg {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+      }
+      .leg li {
+        display: flex;
+        gap: 10px;
+        align-items: center;
+        padding: 8px 0;
+        border-top: 1px solid var(--line);
+      }
+      .sw {
+        width: 12px;
+        height: 12px;
+        border-radius: 4px;
+      }
+      .leg b {
+        margin-left: auto;
+        font-family: var(--head);
+      }
+      /* reviews */
+      .rvg {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+        gap: 16px;
+      }
+      .rv .top2 {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+      }
+      .av {
+        width: 44px;
+        height: 44px;
+        border-radius: 12px;
+        background: linear-gradient(135deg, var(--a), var(--b));
+        color: #fff;
+        display: grid;
+        place-items: center;
+        font: 700 15px var(--head);
+      }
+      .rv h3 {
+        font-size: 16px;
+      }
+      .st {
+        color: var(--c);
+        letter-spacing: 2px;
+        margin: 12px 0 6px;
+      }
+      .rv p {
+        color: var(--dim);
+        font-size: 14.5px;
+        margin: 0;
+      }
+      .sc {
+        font: 700 13px var(--body);
+        color: var(--dim);
+        margin-left: 6px;
+        letter-spacing: 0;
+      }
+      .note {
+        font-size: 12.5px;
+        color: var(--dim);
+        margin-top: 14px;
+      }
+      /* cases + faq + form */
+      .cg {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+        gap: 18px;
+      }
+      .case {
+        background: var(--card);
+        border: 1px solid var(--line);
+        border-radius: 18px;
+        padding: 24px;
+      }
+      .case small {
+        color: var(--b);
+        font-weight: 700;
+      }
+      .case h3 {
+        font-size: 19px;
+        margin: 6px 0;
+      }
+      .case p {
+        color: var(--dim);
+        font-size: 14.5px;
+        margin: 0;
+      }
+      .case .big {
+        font: 800 34px var(--head);
+        color: var(--a);
+        margin-top: 12px;
+      }
+      .faq {
+        max-width: 800px;
+      }
+      .fi {
+        border-top: 1px solid var(--line);
+      }
+      .fi:last-child {
+        border-bottom: 1px solid var(--line);
+      }
+      .fq {
+        width: 100%;
+        text-align: left;
+        background: none;
+        border: 0;
+        color: var(--ink);
+        font: 600 17px var(--head);
+        padding: 20px 40px 20px 0;
+        cursor: pointer;
+        position: relative;
+      }
+      .fq:after {
+        content: "+";
+        position: absolute;
+        right: 6px;
+        top: 16px;
+        color: var(--b);
+        font-size: 24px;
+      }
+      .fq[aria-expanded="true"]:after {
+        content: "\2212";
+      }
+      .fa {
+        display: none;
+        color: var(--dim);
+        padding-bottom: 16px;
+      }
+      .fq[aria-expanded="true"] + .fa {
+        display: block;
+      }
+      form {
+        display: grid;
+        gap: 14px;
+        background: var(--card);
+        border: 1px solid var(--line);
+        border-radius: 20px;
+        padding: 26px;
+        box-shadow: var(--shadow);
+      }
+      label {
+        display: grid;
+        gap: 6px;
+        font-size: 14px;
+        color: var(--dim);
+      }
+      input,
+      select,
+      textarea {
+        background: var(--bg);
+        border: 1px solid var(--line);
+        color: var(--ink);
+        padding: 11px 12px;
+        border-radius: 10px;
+        font: 15px var(--body);
+        width: 100%;
+      }
+      .bad {
+        border-color: #e5484d;
+      }
+      .hp {
+        position: absolute;
+        left: -9999px;
+        opacity: 0;
+      }
+      #msg {
+        min-height: 20px;
+        font-size: 14px;
+        color: var(--b);
+        margin: 0;
+      }
+      footer {
+        background: #0b1030;
+        color: #c9d0f5;
+        padding: 52px 0 26px;
+      }
+      footer .logo {
+        color: #fff;
+      }
+      .fg {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+        gap: 34px;
+        padding-bottom: 30px;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+      }
+      .fg h4 {
+        color: #fff;
+        margin: 0 0 12px;
+        font: 700 14px var(--head);
+      }
+      .fg a:not(.logo) {
+        display: block;
+        color: #a9b2e6;
+        font-size: 14px;
+        margin-bottom: 9px;
+        overflow-wrap: anywhere;
+      }
+      .fg a:hover {
+        color: #2dd4b0;
+      }
+      .fg p {
+        font-size: 14px;
+        color: #a9b2e6;
+        margin-top: 10px;
+      }
+      .fb {
+        display: flex;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        gap: 8px;
+        padding-top: 20px;
+        font-size: 13px;
+        color: #a9b2e6;
+      }
+      @media (max-width: 860px) {
+        .mbtn {
+          display: block;
+        }
+        nav {
+          display: none;
+          position: absolute;
+          top: 100%;
+          left: 0;
+          right: 0;
+          background: var(--bg);
+          flex-direction: column;
+          align-items: stretch;
+          padding: 20px 24px;
+          gap: 16px;
+          border-bottom: 1px solid var(--line);
+        }
+        nav.open {
+          display: flex;
+        }
+        .tbtn {
+          margin-left: auto;
+        }
+        .slide.on {
+          grid-template-columns: 1fr;
+          gap: 28px;
+          padding-top: 40px;
+        }
+        .kp {
+          grid-template-columns: 1fr 1fr 1fr;
+        }
+      }
+      /* professional layer: neutral surfaces, one red accent, black pills */
+      h1,
+      h2,
+      h3 {
+        font-weight: 800;
+        letter-spacing: -0.025em;
+      }
+      :focus-visible {
+        outline-color: var(--a);
+      }
+      .btn {
+        border-radius: 999px;
+        font-weight: 700;
+      }
+      .btn-p:hover {
+        transform: none;
+      }
+      .btn-o {
+        background: transparent;
+        border: 2px solid var(--ink);
+      }
+      .btn-o:hover {
+        background: var(--ink);
+        color: var(--bg);
+        border-color: var(--ink);
+      }
+      .top,
+      footer {
+        background: #1a1a1a;
+      }
+      .top a:hover,
+      .top .r,
+      .fg a:hover {
+        color: #b79cff;
+      }
+      .logo i {
+        background: none;
+        color: var(--a);
+        -webkit-text-fill-color: currentColor;
+      }
+      .hero {
+        background: var(--bg2);
+        border-bottom: 1px solid var(--line);
+      }
+      .dash,
+      .card,
+      .plan,
+      .rv,
+      .case,
+      form,
+      .steps li {
+        border-radius: 12px;
+      }
+      .card,
+      .plan,
+      .rv,
+      .case,
+      form,
+      .steps li {
+        box-shadow: none;
+      }
+      .bars i {
+        background: var(--ink);
+        opacity: 0.14;
+        border-radius: 3px;
+      }
+      .bars i:last-child {
+        background: var(--a);
+        opacity: 1;
+      }
+      .live {
+        color: var(--dim);
+      }
+      .kp small {
+        font-size: 12.5px;
+      }
+      .stats b,
+      .price,
+      .case .big {
+        color: var(--ink);
+      }
+      .ticks li:before {
+        background: var(--a);
+        width: 8px;
+        height: 8px;
+        top: 19px;
+        left: 4px;
+      }
+      .tab {
+        border-radius: 999px;
+      }
+      .tab.on {
+        background: var(--ink);
+        color: var(--bg);
+        border-color: var(--ink);
+      }
+      .card.tag {
+        border-top: 3px solid var(--a);
+      }
+      .plan.f {
+        border: 2px solid var(--a);
+        background: var(--card);
+      }
+      .badge {
+        background: var(--a);
+        color: #fff;
+      }
+      .plan li:before {
+        color: var(--a);
+      }
+      .steps li:before {
+        background: var(--ink);
+        color: var(--bg);
+      }
+      .chips span {
+        border-radius: 8px;
+      }
+      .av {
+        background: var(--ink);
+        color: var(--bg);
+        border-radius: 50%;
+      }
+      .st {
+        color: var(--s);
+      }
+      .sc {
+        color: var(--dim);
+      }
+      .fq:after,
+      #msg,
+      .case small {
+        color: var(--a);
+      }
+      .dot.on {
+        background: var(--a) !important;
+        border-color: var(--a) !important;
+      }
+      @media (prefers-reduced-motion: reduce) {
+        html {
+          scroll-behavior: auto;
+        }
+        * {
+          transition: none !important;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div id="app"></div>
+    <script>
+      (function () {
+        const $ = (s, r = document) => r.querySelector(s),
+          $$ = (s, r = document) => [...r.querySelectorAll(s)];
+        const money = (a) => (/^\d/.test(a) ? "AED " + a : a);
+
+        /* ---------------- content ---------------- */
+        const nav = [
+          ["About", "#about"],
+          ["Services", "#services"],
+          ["Packages", "#packages"],
+          ["Process", "#process"],
+          ["Reviews", "#reviews"],
+          ["FAQ", "#faq"],
+        ];
+        const stats = [
+          [40, "+", "storefronts managed"],
+          [3, "", "marketplaces"],
+          [24, "h", "escalation response"],
+          [1200, "+", "listings published"],
+        ];
+        const dash = (t, k, b) =>
+          `<div class="dash" aria-hidden="true"><div class="dh"><b>${t}</b><span class="live">&#9679; Sample data</span></div><div class="kp">${k.map((x) => `<div><small>${x[1]}</small><strong>${x[0]}</strong><em>${x[2]}</em></div>`).join("")}</div><div class="bars">${b.map((h) => `<i style="height:${h}%"></i>`).join("")}</div></div>`;
+        const slides = [
+          [
+            "Listings that pass QC the first time",
+            "Single, bulk, bundle and N-SKU listings for Noon, Amazon and Trendyol, built to get approved.",
+            "View listing packages",
+            "#packages",
+            dash(
+              "Listing health",
+              [
+                ["1,240", "Live listings", "+18%"],
+                ["98%", "QC pass rate", "+4%"],
+                ["4.8", "Content score", "+0.3"],
+              ],
+              [30, 42, 38, 55, 62, 58, 74, 88],
+            ),
+          ],
+          [
+            "Full account handling on all three marketplaces",
+            "Inventory, payments, seller rating, RTV and escalations, handled by one dedicated manager.",
+            "See what we handle",
+            "#services",
+            dash(
+              "Account health",
+              [
+                ["4.9", "Seller rating", "Stable"],
+                ["24h", "Escalations", "On time"],
+                ["0", "Stock-outs", "This month"],
+              ],
+              [60, 64, 62, 70, 72, 75, 74, 80],
+            ),
+          ],
+          [
+            "Sales boost plans with ads management",
+            "3-month plans that combine listings, account care and ad campaigns to grow your sales.",
+            "Book a free audit",
+            "#contact",
+            dash(
+              "Sales growth",
+              [
+                ["+38%", "Sales", "3 months"],
+                ["3.2x", "ROAS", "Ads"],
+                ["-21%", "ACoS", "Since start"],
+              ],
+              [20, 28, 35, 44, 58, 66, 81, 96],
+            ),
+          ],
+        ];
+        const services = [
+          [
+            "Product Listing",
+            "Single and bulk listing with QC approval, 1,200+ listings per month.",
+            "noon amazon trendyol",
+          ],
+          [
+            "Bundle Listing",
+            "Bundle and combo listings that lift basket size.",
+            "noon amazon trendyol",
+          ],
+          [
+            "N-SKU Listing",
+            "N-series listings with their own banner design per series.",
+            "noon amazon trendyol",
+          ],
+          [
+            "Custom Product Listing",
+            "Customized product features and content.",
+            "noon amazon trendyol",
+          ],
+          [
+            "ASN & Warehouse Inbound",
+            "Create ASNs and shipments, then send your units to Noon and Amazon warehouses (FBN / FBA).",
+            "noon amazon",
+          ],
+          [
+            "Account Management",
+            "Inventory, payments, seller rating, bulk tasks, RTV and escalations.",
+            "noon amazon trendyol",
+          ],
+          [
+            "Ads & Sales Boost",
+            "Campaign setup, daily optimization and weekly reporting.",
+            "noon amazon",
+          ],
+          [
+            "Deals & Coupons",
+            "Promotion planning and enrollment.",
+            "noon amazon",
+          ],
+          [
+            "Brand Store Creation",
+            "Includes trademark support, A+ content and store design.",
+            "amazon",
+          ],
+          [
+            "Brand Ungating",
+            "Get restricted brands approved on Trendyol.",
+            "trendyol",
+          ],
+          [
+            "Fresh Seller Onboarding",
+            "From account setup to first sale.",
+            "noon amazon trendyol",
+          ],
+        ];
+        const ALL = "noon amazon trendyol";
+        const plans = [
+          [
+            "Listing",
+            "500",
+            "/ month",
+            [
+              "Up to 1,200 listings",
+              "QC approval included",
+              "Extra 2,000 listings: AED 500",
+            ],
+            ALL,
+          ],
+          [
+            "Listing + Bundle",
+            "Custom",
+            "",
+            [
+              "Listing plan plus bundle listing",
+              "QC approval included",
+              "Bundle banners on request",
+            ],
+            ALL,
+          ],
+          [
+            "N-SKU Listing",
+            "1,000",
+            "/ 3,000 listings",
+            [
+              "N-series listing",
+              "Separate banner per series",
+              "QC approval included",
+            ],
+            ALL,
+          ],
+          [
+            "Custom Product",
+            "1,000",
+            "+ AED 500 custom",
+            [
+              "Listing: AED 1,000",
+              "Customization feature: AED 500",
+              "QC approval included",
+            ],
+            ALL,
+          ],
+          [
+            "Sales Boost",
+            "3,000",
+            "/ 3 months",
+            [
+              "Listing + account management",
+              "Weekly reporting",
+              "Deals & coupons",
+            ],
+            ALL + " merged",
+          ],
+          [
+            "Sales Boost + Ads",
+            "4,500",
+            "/ 3 months",
+            [
+              "Everything in Sales Boost",
+              "Ads campaign management",
+              "Priority support",
+            ],
+            ALL + " merged",
+            1,
+          ],
+          [
+            "Account Handling",
+            "1,000",
+            "/ month",
+            [
+              "Inventory & payment handling",
+              "Seller rating, bulk tasks, RTV",
+              "Escalations in 24 to 48 hours",
+              "Deals & coupons",
+              "500 listings",
+              "Brand store (with trademark)",
+              "Listing optimization",
+            ],
+            ALL,
+          ],
+          [
+            "Trendyol Brand Ungating",
+            "Custom",
+            "",
+            ["Brand approval support", "Document guidance", "Trendyol only"],
+            "trendyol",
+          ],
+          [
+            "Fresh Seller Onboarding",
+            "Custom",
+            "",
+            ["Account setup", "Initial listings", "Store setup"],
+            ALL,
+          ],
+          [
+            "New Seller Total Package",
+            "Custom",
+            "",
+            [
+              "Onboarding + listings",
+              "Account handling",
+              "Sales boost with ads",
+            ],
+            ALL + " merged",
+          ],
+          [
+            "Merged Pack",
+            "Custom",
+            "",
+            [
+              "One plan for Noon, Amazon and Trendyol",
+              "Single dashboard and report",
+              "One account manager",
+            ],
+            "merged",
+          ],
+        ];
+        const steps = [
+          ["Audit", "We review your catalog, content and account health."],
+          ["Setup", "Listings, banners and account fixes go live."],
+          ["Launch", "Ads, deals and coupons start running."],
+          ["Scale", "Weekly reports and new ideas every month."],
+        ];
+        const cats = [
+          "Beauty & Care",
+          "Home & Kitchen",
+          "Electronics",
+          "Fashion",
+          "Baby & Mother",
+          "Health",
+          "Toys & Games",
+          "Grocery",
+        ];
+        const faq = [
+          [
+            "How long does onboarding take?",
+            "Most sellers are live within a few days. We confirm the timeline after the free audit.",
+          ],
+          [
+            "Do I keep control of my account?",
+            "Yes. The account stays in your name and you keep full access.",
+          ],
+          [
+            "Which marketplaces do you support?",
+            "Noon, Amazon and Trendyol, together or one at a time.",
+          ],
+          [
+            "Is there a minimum contract?",
+            "Listing plans are one month. Sales boost plans run for 3 months.",
+          ],
+          [
+            "Do you offer support in other languages?",
+            "Our team works in English.",
+          ],
+        ];
+        const cases = [
+          [
+            "Noon",
+            "Beauty seller doubles monthly orders",
+            "Clean listings plus deals planning.",
+            "+112%",
+          ],
+          [
+            "Amazon",
+            "Electronics brand cuts ad cost",
+            "New campaign structure and negative keywords.",
+            "-24% ACoS",
+          ],
+          [
+            "Trendyol",
+            "Fashion label gets brand approved",
+            "Ungating plus bulk upload.",
+            "12 days",
+          ],
+        ];
+        const names = [
+          "Al Noor Trading",
+          "Desert Rose Beauty",
+          "Gulf Kitchenware LLC",
+          "Skyline Electronics",
+          "Petal & Pine Trading",
+          "Falcon Home Essentials",
+          "Marina Kids Store",
+          "Oasis Wellness FZE",
+          "Nova Fashion House",
+          "Bright Cart Trading",
+          "Sahara Gadgets",
+          "Palm Grove Grocery",
+          "Zenith Toys LLC",
+          "Blue Dune Lifestyle",
+        ];
+        const quotes = [
+          "Our listings were approved on the first attempt.",
+          "Escalations get answered within a day. Very reliable.",
+          "Sales went up steadily after the ads setup.",
+          "Clear weekly reports, no surprises.",
+          "They fixed our seller rating in a few weeks.",
+          "Bundle listings brought a noticeable lift in orders.",
+          "Easy to work with and quick on WhatsApp.",
+          "Our inventory and payments are finally under control.",
+          "Onboarding was smooth from day one.",
+        ];
+        const shuffle = (a) => {
+          a = a.slice();
+          for (let i = a.length - 1; i > 0; i--) {
+            const j = Math.floor(Math.random() * (i + 1));
+            [a[i], a[j]] = [a[j], a[i]];
+          }
+          return a;
+        };
+        const ini = (s) =>
+          s
+            .split(/\W+/)
+            .filter(Boolean)
+            .slice(0, 2)
+            .map((w) => w[0])
+            .join("")
+            .toUpperCase();
+        const donut = (d) => {
+          const t = d.reduce((a, x) => a + x[1], 0),
+            R = 70,
+            C = 2 * Math.PI * R;
+          let off = 0;
+          return `<svg class="donut" viewBox="0 0 200 200" role="img" aria-label="Sales by marketplace (sample)">${d
+            .map((x) => {
+              const l = (x[1] / t) * C,
+                s = `<circle cx="100" cy="100" r="${R}" fill="none" stroke="${x[2]}" stroke-width="30" stroke-dasharray="${l} ${C - l}" stroke-dashoffset="${-off}" transform="rotate(-90 100 100)"/>`;
+              off += l;
+              return s;
+            })
+            .join(
+              "",
+            )}<text x="100" y="106" text-anchor="middle" font-family="Bricolage Grotesque,sans-serif" font-weight="800" font-size="26" fill="currentColor">${t}%</text></svg>`;
+        };
+        const pie = [
+          ["Noon", 45, "var(--a)"],
+          ["Amazon", 35, "var(--b)"],
+          ["Trendyol", 20, "var(--c)"],
+        ];
+
+        /* random reviews: new names, ratings and quotes on every page load */
+        const rq = shuffle(quotes),
+          rr = shuffle([5, 4, 5, 4, 5, 4]),
+          reviews = shuffle(names)
+            .slice(0, 6)
+            .map((n, i) => ({ n, r: rr[i], q: rq[i % rq.length] }));
+        const avg = (
+          reviews.reduce((a, x) => a + x.r, 0) / reviews.length
+        ).toFixed(1);
+
+        /* ---------------- render ---------------- */
+        const tabs = (id, items) =>
+          `<div class="tabs" data-t="${id}">${items.map((t, i) => `<button class="tab${i ? "" : " on"}" data-k="${t[0]}">${t[1]}</button>`).join("")}</div>`;
+        const T4 = [
+          ["all", "All"],
+          ["noon", "Noon"],
+          ["amazon", "Amazon"],
+          ["trendyol", "Trendyol"],
+        ];
+        const sec = (id, cls, inner) =>
+          `<section id="${id}" class="sec ${cls}"><div class="wrap">${inner}</div></section>`;
+        const foot = `<footer><div class="wrap fg"><div><a href="#top" class="logo">${BRAND}</a><p>Marketplace growth partner for UAE sellers.</p></div>
+<div><h4>Company</h4><a href="#about">About</a><a href="#process">Process</a><a href="#faq">FAQ</a></div>
+<div><h4>Services</h4><a href="#services">Listing</a><a href="#services">Account management</a><a href="#packages">Packages</a></div>
+<div><h4>Contact</h4><a href="mailto:${EMAIL}">${EMAIL}</a><a href="https://wa.me/${WA}">${PHONE} (WhatsApp)</a></div></div>
+<div class="wrap fb"><span>&copy; ${new Date().getFullYear()} ${BRAND}</span><span>English support only</span></div></footer>`;
+
+        $("#app").innerHTML =
+          `<div class="top"><div class="wrap"><a href="mailto:${EMAIL}">${EMAIL}</a><a href="https://wa.me/${WA}">${PHONE} (WhatsApp)</a><a class="r" href="#contact">Get a free audit</a></div></div>
+<header><div class="wrap nav"><a href="#top" class="logo">SellerOps <i>Partners</i></a>
+<button class="tbtn" id="tb" type="button"></button><button class="mbtn" id="mb" aria-expanded="false">Menu</button>
+<nav id="nv">${nav.map((n) => `<a href="${n[1]}">${n[0]}</a>`).join("")}<a class="btn btn-p" href="#contact">Get a proposal</a></nav></div></header>
+<main id="top">
+<section class="hero"><div class="wrap">${slides.map((s, i) => `<div class="slide${i ? "" : " on"}"><div><h1>${s[0]}</h1><p>${s[1]}</p><a class="btn btn-p" href="${s[3]}">${s[2]}</a></div>${s[4]}</div>`).join("")}
+<div class="ctrl"><button id="pv" aria-label="Previous slide">&larr;</button><span id="dots" style="display:flex;gap:6px"></span><button id="nx" aria-label="Next slide">&rarr;</button></div></div></section>
+<section class="sec alt" style="padding:44px 0"><div class="wrap stats">${stats.map((s) => `<div><b><span data-c="${s[0]}">0</span>${s[1]}</b><span class="l">${s[2]}</span></div>`).join("")}</div></section>
+${sec(
+  "about",
+  "",
+  `<div class="two"><div><h2>About ${BRAND}</h2><p class="lead">We help UAE sellers list, run and grow their stores on Noon, Amazon and Trendyol. One team, one report, one point of contact.</p><ul class="ticks"><li>Expertise on all three marketplaces</li><li>Dedicated account manager</li><li>English support</li><li>Clear monthly reporting</li></ul></div>
+${dash(
+  "Your account at a glance",
+  [
+    ["+38%", "Sales", "3 months"],
+    ["1,240", "Listings", "Live"],
+    ["4.8", "Rating", "Seller"],
+  ],
+  [40, 52, 48, 66, 60, 78, 90],
+)}</div>`,
+)}
+${sec("services", "alt", `<h2>Our services</h2><p class="lead">Pick a marketplace to see what we handle.</p>${tabs("s", T4)}<div class="cards" id="sc">${services.map((s) => `<article class="card tag" data-p="${s[2]}"><h3>${s[0]}</h3><p>${s[1]}</p></article>`).join("")}</div>`)}
+${sec("packages", "", `<h2>Packages &amp; pricing</h2><p class="lead">All prices in AED. Plans marked Custom are quoted after a free audit.</p>${tabs("p", T4.concat([["merged", "Merged"]]))}<div class="plans" id="pc">${plans.map((p) => `<div class="plan${p[5] ? " f" : ""}" data-p="${p[4]}">${p[5] ? '<span class="badge">Popular</span>' : ""}<h3>${p[0]}</h3><div class="price">${money(p[1])}${p[2] ? ` <small>${p[2]}</small>` : ""}</div><ul>${p[3].map((f) => `<li>${f}</li>`).join("")}</ul><a class="btn ${p[5] ? "btn-p" : "btn-o"}" href="#contact">Choose plan</a></div>`).join("")}</div>`)}
+${sec("process", "alt", `<h2>How we work</h2><ol class="steps">${steps.map((s) => `<li><h3>${s[0]}</h3><p>${s[1]}</p></li>`).join("")}</ol>`)}
+${sec("industries", "", `<h2>Categories we serve</h2><p class="lead">From beauty to grocery.</p><div class="chips">${cats.map((c) => `<span>${c}</span>`).join("")}</div>`)}
+${sec(
+  "insights",
+  "alt",
+  `<h2>Results you can see</h2><p class="lead">A sample of the dashboard view we share with clients. Numbers are illustrative.</p><div class="ins">
+<div class="dash"><div class="dh"><b>Sales by marketplace</b><span class="live">&#9679; Sample data</span></div>${donut(pie)}<ul class="leg">${pie.map((x) => `<li><span class="sw" style="background:${x[2]}"></span>${x[0]}<b>${x[1]}%</b></li>`).join("")}</ul></div>
+${dash(
+  "Monthly orders",
+  [
+    ["2,480", "Orders", "+22%"],
+    ["AED 318k", "Revenue", "+31%"],
+    ["96%", "On-time", "+2%"],
+  ],
+  [34, 40, 46, 52, 61, 70, 82, 94, 88, 100],
+)}</div>`,
+)}
+${sec("reviews", "", `<h2>What clients say</h2><p class="lead">Average rating ${avg} out of 5.</p><div class="rvg">${reviews.map((r) => `<article class="rv"><div class="top2"><span class="av">${ini(r.n)}</span><h3>${r.n.replace(/&/g, "&amp;")}</h3></div><div class="st" role="img" aria-label="Rated ${r.r} out of 5">${"★".repeat(r.r)}${"☆".repeat(5 - r.r)}<span class="sc">${r.r}.0</span></div><p>&ldquo;${r.q}&rdquo;</p></article>`).join("")}</div>${SHOW_SAMPLE_TAG ? '<p class="note">Sample reviews shown for design preview.</p>' : ""}`)}
+${sec("cases", "alt", `<h2>Case studies</h2><div class="cg">${cases.map((c) => `<a class="case" href="#contact"><small>${c[0]}</small><h3>${c[1]}</h3><p>${c[2]}</p><div class="big">${c[3]}</div></a>`).join("")}</div>`)}
+${sec("faq", "", `<h2>Frequently asked questions</h2><div class="faq">${faq.map((f, i) => `<div class="fi"><button class="fq" aria-expanded="false" aria-controls="a${i}">${f[0]}</button><div class="fa" id="a${i}"><p>${f[1]}</p></div></div>`).join("")}</div>`)}
+${sec(
+  "contact",
+  "alt",
+  `<div class="two"><div><h2>Get in touch</h2><p class="lead">We reply within one business day.</p><p>Email: <a href="mailto:${EMAIL}"><b>${EMAIL}</b></a><br>WhatsApp: <a href="https://wa.me/${WA}"><b>${PHONE}</b></a></p></div>
+<form id="cf" novalidate><label>Name<input name="name" required></label><label>Email<input type="email" name="email" required></label><label>Phone / WhatsApp<input type="tel" name="phone"></label>
+<label>Marketplace<select name="platform"><option>Noon</option><option>Amazon</option><option>Trendyol</option><option>All three</option></select></label><label>Message<textarea name="message" rows="4"></textarea></label>
+<input class="hp" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true"><button class="btn btn-p" type="submit">Send request</button><p id="msg" role="status"></p></form></div>`,
+)}
+</main>${foot}`;
+
+        /* ---------------- behaviour ---------------- */
+        const root = document.documentElement,
+          tb = $("#tb");
+        const setT = (t) => {
+          root.setAttribute("data-theme", t);
+          tb.textContent = t === "dark" ? "☀ Light" : "☾ Dark";
+          tb.setAttribute(
+            "aria-label",
+            t === "dark" ? "Switch to light mode" : "Switch to dark mode",
+          );
+        };
+        setT(root.getAttribute("data-theme"));
+        tb.onclick = () => {
+          const n =
+            root.getAttribute("data-theme") === "dark" ? "light" : "dark";
+          setT(n);
+          try {
+            localStorage.setItem("theme", n);
+          } catch (e) {}
+        };
+        $("#mb").onclick = function () {
+          this.setAttribute("aria-expanded", $("#nv").classList.toggle("open"));
+        };
+        $$("#nv a").forEach(
+          (a) => (a.onclick = () => $("#nv").classList.remove("open")),
+        );
+
+        const sl = $$(".slide"),
+          dots = $("#dots");
+        let cur = 0,
+          tm;
+        sl.forEach((_, i) => {
+          const d = document.createElement("button");
+          d.className = "dot" + (i ? "" : " on");
+          d.setAttribute("aria-label", "Go to slide " + (i + 1));
+          d.onclick = () => {
+            go(i);
+            rs();
+          };
+          dots.appendChild(d);
+        });
+        const go = (n) => {
+          cur = (n + sl.length) % sl.length;
+          sl.forEach((s, i) => s.classList.toggle("on", i === cur));
+          $$(".dot").forEach((d, i) => d.classList.toggle("on", i === cur));
+        };
+        const rs = () => {
+          clearInterval(tm);
+          tm = setInterval(() => go(cur + 1), 5500);
+        };
+        $("#pv").onclick = () => {
+          go(cur - 1);
+          rs();
+        };
+        $("#nx").onclick = () => {
+          go(cur + 1);
+          rs();
+        };
+        rs();
+
+        const io = new IntersectionObserver(
+          (es) =>
+            es.forEach((e) => {
+              if (!e.isIntersecting) return;
+              const el = e.target,
+                end = +el.dataset.c,
+                t0 = performance.now();
+              (function f(n) {
+                const p = Math.min((n - t0) / 1200, 1);
+                el.textContent = Math.round(end * p);
+                if (p < 1) requestAnimationFrame(f);
+              })(t0);
+              io.unobserve(el);
+            }),
+          { threshold: 0.5 },
+        );
+        $$("[data-c]").forEach((c) => io.observe(c));
+
+        [
+          ["s", "#sc"],
+          ["p", "#pc"],
+        ].forEach(([id, list]) =>
+          $$(`[data-t=${id}] .tab`).forEach(
+            (b) =>
+              (b.onclick = () => {
+                $$(`[data-t=${id}] .tab`).forEach((x) =>
+                  x.classList.remove("on"),
+                );
+                b.classList.add("on");
+                $$(list + " > *").forEach((c) =>
+                  c.classList.toggle(
+                    "hide",
+                    b.dataset.k !== "all" &&
+                      !c.dataset.p.split(" ").includes(b.dataset.k),
+                  ),
+                );
+              }),
+          ),
+        );
+        /* Merged tab should show merged plans only; All shows everything (handled above) */
+
+        $$(".fq").forEach(
+          (b) =>
+            (b.onclick = () => {
+              const o = b.getAttribute("aria-expanded") === "true";
+              $$(".fq").forEach((x) =>
+                x.setAttribute("aria-expanded", "false"),
+              );
+              b.setAttribute("aria-expanded", String(!o));
+            }),
+        );
+
+        /* contact form: tries online delivery to EMAIL, falls back to the visitor's mail app */
+        const f = $("#cf"),
+          msg = $("#msg");
+        f.onsubmit = async (e) => {
+          e.preventDefault();
+          let ok = true;
+          ["name", "email"].forEach((k) => {
+            const el = f.elements[k],
+              v = el.value.trim(),
+              bad = !v || (k === "email" && !/^\S+@\S+\.\S+$/.test(v));
+            el.classList.toggle("bad", bad);
+            if (bad) ok = false;
+          });
+          if (!ok) {
+            msg.textContent = "Please fill in your name and a valid email.";
+            return;
+          }
+          const d = Object.fromEntries(new FormData(f)),
+            btn = f.querySelector("button");
+          const mail = () => {
+            const body = [
+              "Hello " + BRAND + " team,",
+              "",
+              "Name: " + d.name,
+              "Email: " + d.email,
+              "Phone: " + (d.phone || "-"),
+              "Marketplace: " + d.platform,
+              "",
+              "Message:",
+              d.message || "-",
+            ].join("\r\n");
+            location.href =
+              "mailto:" +
+              EMAIL +
+              "?subject=" +
+              encodeURIComponent("Enquiry from " + d.name + " | " + BRAND) +
+              "&body=" +
+              encodeURIComponent(body);
+            msg.textContent =
+              "Opening your email app. Press Send there to finish.";
+          };
+          if (location.protocol === "file:") {
+            mail();
+            return;
+          }
+          btn.disabled = true;
+          btn.textContent = "Sending...";
+          msg.textContent = "";
+          try {
+            const c = new AbortController(),
+              t = setTimeout(() => c.abort(), 8000);
+            const r = await fetch("https://formsubmit.co/ajax/" + EMAIL, {
+              method: "POST",
+              headers: {
+                "Content-Type": "application/json",
+                Accept: "application/json",
+              },
+              body: JSON.stringify({
+                _subject: "New enquiry from the " + BRAND + " website",
+                _template: "table",
+                _captcha: "false",
+                ...d,
+              }),
+              signal: c.signal,
+            });
+            clearTimeout(t);
+            const j = await r.json().catch(() => ({}));
+            if (!r.ok || j.success === false || j.success === "false") throw 0;
+            msg.textContent = "Thanks. We will reply within one business day.";
+            f.reset();
+          } catch (x) {
+            mail();
+          }
+          btn.disabled = false;
+          btn.textContent = "Send request";
+        };
+      })();
+    </script>
+  </body>
+</html>
